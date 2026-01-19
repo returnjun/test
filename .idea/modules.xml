@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/CodeDesign.iml" filepath="$PROJECT_DIR$/CodeDesign.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-10.0-1/tutorials-10.0-1.iml" filepath="$PROJECT_DIR$/tutorials-10.0-1/tutorials-10.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-10.0-2/tutorials-10.0-2.iml" filepath="$PROJECT_DIR$/tutorials-10.0-2/tutorials-10.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-11.0-1/tutorials-11.0-1.iml" filepath="$PROJECT_DIR$/tutorials-11.0-1/tutorials-11.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-11.0-2/tutorials-11.0-2.iml" filepath="$PROJECT_DIR$/tutorials-11.0-2/tutorials-11.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-12.0-0/tutorials-12.0-0.iml" filepath="$PROJECT_DIR$/tutorials-12.0-0/tutorials-12.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-12.0-1/tutorials-12.0-1.iml" filepath="$PROJECT_DIR$/tutorials-12.0-1/tutorials-12.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-12.0-2/tutorials-12.0-2.iml" filepath="$PROJECT_DIR$/tutorials-12.0-2/tutorials-12.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-13.0-0/tutorials-13.0-0.iml" filepath="$PROJECT_DIR$/tutorials-13.0-0/tutorials-13.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-13.0-1/tutorials-13.0-1.iml" filepath="$PROJECT_DIR$/tutorials-13.0-1/tutorials-13.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-13.0-2/tutorials-13.0-2.iml" filepath="$PROJECT_DIR$/tutorials-13.0-2/tutorials-13.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-14.0-1/tutorials-14.0-1.iml" filepath="$PROJECT_DIR$/tutorials-14.0-1/tutorials-14.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-14.0-2/tutorials-14.0-2.iml" filepath="$PROJECT_DIR$/tutorials-14.0-2/tutorials-14.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-15.0-0/tutorials-15.0-0.iml" filepath="$PROJECT_DIR$/tutorials-15.0-0/tutorials-15.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-16.0-0/tutorials-16.0-0.iml" filepath="$PROJECT_DIR$/tutorials-16.0-0/tutorials-16.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-16.0-1/tutorials-16.0-1.iml" filepath="$PROJECT_DIR$/tutorials-16.0-1/tutorials-16.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-16.0-2/tutorials-16.0-2.iml" filepath="$PROJECT_DIR$/tutorials-16.0-2/tutorials-16.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-17.0-0/tutorials-17.0-0.iml" filepath="$PROJECT_DIR$/tutorials-17.0-0/tutorials-17.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-17.0-1/tutorials-17.0-1.iml" filepath="$PROJECT_DIR$/tutorials-17.0-1/tutorials-17.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-17.0-2/tutorials-17.0-2.iml" filepath="$PROJECT_DIR$/tutorials-17.0-2/tutorials-17.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-18.0-0/tutorials-18.0-0.iml" filepath="$PROJECT_DIR$/tutorials-18.0-0/tutorials-18.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-19.0-1/tutorials-19.0-1.iml" filepath="$PROJECT_DIR$/tutorials-19.0-1/tutorials-19.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-19.0-2/tutorials-19.0-2.iml" filepath="$PROJECT_DIR$/tutorials-19.0-2/tutorials-19.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.1-0/tutorials-2.1-0.iml" filepath="$PROJECT_DIR$/tutorials-2.1-0/tutorials-2.1-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.1-1/tutorials-2.1-1.iml" filepath="$PROJECT_DIR$/tutorials-2.1-1/tutorials-2.1-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.2-0/tutorials-2.2-0.iml" filepath="$PROJECT_DIR$/tutorials-2.2-0/tutorials-2.2-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.3-0/tutorials-2.3-0.iml" filepath="$PROJECT_DIR$/tutorials-2.3-0/tutorials-2.3-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.3-1/tutorials-2.3-1.iml" filepath="$PROJECT_DIR$/tutorials-2.3-1/tutorials-2.3-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.4-0/tutorials-2.4-0.iml" filepath="$PROJECT_DIR$/tutorials-2.4-0/tutorials-2.4-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.4-1/tutorials-2.4-1.iml" filepath="$PROJECT_DIR$/tutorials-2.4-1/tutorials-2.4-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.5-0/tutorials-2.5-0.iml" filepath="$PROJECT_DIR$/tutorials-2.5-0/tutorials-2.5-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.5-1/tutorials-2.5-1.iml" filepath="$PROJECT_DIR$/tutorials-2.5-1/tutorials-2.5-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.6-0/tutorials-2.6-0.iml" filepath="$PROJECT_DIR$/tutorials-2.6-0/tutorials-2.6-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-2.6-1/tutorials-2.6-1.iml" filepath="$PROJECT_DIR$/tutorials-2.6-1/tutorials-2.6-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-20.0-0/tutorials-20.0-0.iml" filepath="$PROJECT_DIR$/tutorials-20.0-0/tutorials-20.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-21.0-0/tutorials-21.0-0.iml" filepath="$PROJECT_DIR$/tutorials-21.0-0/tutorials-21.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-21.0-1/tutorials-21.0-1.iml" filepath="$PROJECT_DIR$/tutorials-21.0-1/tutorials-21.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-21.0-2/tutorials-21.0-2.iml" filepath="$PROJECT_DIR$/tutorials-21.0-2/tutorials-21.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-22.0-0/tutorials-22.0-0.iml" filepath="$PROJECT_DIR$/tutorials-22.0-0/tutorials-22.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-22.0-1/tutorials-22.0-1.iml" filepath="$PROJECT_DIR$/tutorials-22.0-1/tutorials-22.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-22.0-2/tutorials-22.0-2.iml" filepath="$PROJECT_DIR$/tutorials-22.0-2/tutorials-22.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-23.0-1/tutorials-23.0-1.iml" filepath="$PROJECT_DIR$/tutorials-23.0-1/tutorials-23.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-23.0-2/tutorials-23.0-2.iml" filepath="$PROJECT_DIR$/tutorials-23.0-2/tutorials-23.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-24.0-0/tutorials-24.0-0.iml" filepath="$PROJECT_DIR$/tutorials-24.0-0/tutorials-24.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-25.0-0/tutorials-25.0-0.iml" filepath="$PROJECT_DIR$/tutorials-25.0-0/tutorials-25.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-4.0-0/tutorials-4.0-0.iml" filepath="$PROJECT_DIR$/tutorials-4.0-0/tutorials-4.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-4.0-1/tutorials-4.0-1.iml" filepath="$PROJECT_DIR$/tutorials-4.0-1/tutorials-4.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-4.0-2/tutorials-4.0-2.iml" filepath="$PROJECT_DIR$/tutorials-4.0-2/tutorials-4.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-5.0-0/tutorials-5.0-0.iml" filepath="$PROJECT_DIR$/tutorials-5.0-0/tutorials-5.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-5.0-1/tutorials-5.0-1.iml" filepath="$PROJECT_DIR$/tutorials-5.0-1/tutorials-5.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-5.0-2/tutorials-5.0-2.iml" filepath="$PROJECT_DIR$/tutorials-5.0-2/tutorials-5.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-6.0-0/tutorials-6.0-0.iml" filepath="$PROJECT_DIR$/tutorials-6.0-0/tutorials-6.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-6.0-1/tutorials-6.0-1.iml" filepath="$PROJECT_DIR$/tutorials-6.0-1/tutorials-6.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-6.0-2/tutorials-6.0-2.iml" filepath="$PROJECT_DIR$/tutorials-6.0-2/tutorials-6.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-7.0-0/tutorials-7.0-0.iml" filepath="$PROJECT_DIR$/tutorials-7.0-0/tutorials-7.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-7.0-1/tutorials-7.0-1.iml" filepath="$PROJECT_DIR$/tutorials-7.0-1/tutorials-7.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-7.0-2/tutorials-7.0-2.iml" filepath="$PROJECT_DIR$/tutorials-7.0-2/tutorials-7.0-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-8.0-0/tutorials-8.0-0.iml" filepath="$PROJECT_DIR$/tutorials-8.0-0/tutorials-8.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-9.0-0/tutorials-9.0-0.iml" filepath="$PROJECT_DIR$/tutorials-9.0-0/tutorials-9.0-0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-9.0-1/tutorials-9.0-1.iml" filepath="$PROJECT_DIR$/tutorials-9.0-1/tutorials-9.0-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tutorials-9.0-2/tutorials-9.0-2.iml" filepath="$PROJECT_DIR$/tutorials-9.0-2/tutorials-9.0-2.iml" />
+    </modules>
+  </component>
+</project>
